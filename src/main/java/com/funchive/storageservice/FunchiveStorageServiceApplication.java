@@ -2,8 +2,12 @@ package com.funchive.storageservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
+import org.springframework.data.mongodb.repository.config.EnableMongoRepositories;
 
 @SpringBootApplication
+@EnableDiscoveryClient
+@EnableMongoRepositories
 public class FunchiveStorageServiceApplication {
 
 	public static void main(String[] args) {
